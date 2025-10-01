@@ -1,0 +1,55 @@
+# -------------------------------
+# KiCad project ignore patterns
+# -------------------------------
+
+# KiCad backup files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+
+# KiCad autosave / recovery
+_autosave-*
+
+# KiCad project-specific cache
+fp-info-cache/
+sym-lib-table-bak
+fp-lib-table-bak
+
+# Local project settings (machine-specific)
+*.kicad_prl
+*.kicad_prj-bak
+
+# KiCad-generated intermediate files
+*.net
+*.xml
+*.dcm
+*.cmp
+*.cache.lib
+*.bak
+
+# Gerber/plot output (you can regenerate anytime)
+gerbers/
+plot/
+*.gbr
+*.drl
+*.d356
+*.rpt
+*.pos
+*.csv
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Compressed backup archives
+*.zip
+*.tar
+*.tar.gz
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.~lock.*
+*.bak~
